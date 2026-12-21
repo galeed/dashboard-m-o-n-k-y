@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     default: "Meow Audio App 2",
   },
   description:
-    "A local-first lossless music player for your personal library.",
+    "Reproductor de música sin pérdida para tu biblioteca personal, con importación local, ecualizador y transiciones de audio.",
     generator: 'v0.app'
 };
 
@@ -33,7 +33,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="es" className="dark">
       <head>
         <link
           rel="preload"
