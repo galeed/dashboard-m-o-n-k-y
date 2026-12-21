@@ -19,6 +19,7 @@
     position: fixed;
     inset: auto 1rem 1rem;
     width: auto;
+    translate: none;
   }
 }
 
